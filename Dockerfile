@@ -1,4 +1,4 @@
-FROM alpine:3.24 AS builder
+FROM alpine:3.25 AS builder
 
 ARG VERSION
 
@@ -18,7 +18,7 @@ RUN cd CMake && \
 RUN rm -rf /usr/local/share/cmake-*/Help && \
     rm -rf /usr/local/doc/cmake-*/
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk update && \
     apk add --no-cache gcc g++ make && \
